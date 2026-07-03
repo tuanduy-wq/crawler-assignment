@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crawler.Shared", "Crawler.Shared\Crawler.Shared.csproj", "{AFE533D1-0BA7-4207-9ABE-301A779E9FEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crawler.Producer", "Crawler.Producer\Crawler.Producer.csproj", "{32867565-59AD-47B5-A09F-08ED25FC36D3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crawler.Consumer", "Crawler.Consumer\Crawler.Consumer.csproj", "{286B33D9-ACB6-421C-BBBE-87B55C71E878}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AFE533D1-0BA7-4207-9ABE-301A779E9FEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFE533D1-0BA7-4207-9ABE-301A779E9FEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFE533D1-0BA7-4207-9ABE-301A779E9FEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFE533D1-0BA7-4207-9ABE-301A779E9FEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32867565-59AD-47B5-A09F-08ED25FC36D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32867565-59AD-47B5-A09F-08ED25FC36D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32867565-59AD-47B5-A09F-08ED25FC36D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32867565-59AD-47B5-A09F-08ED25FC36D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{286B33D9-ACB6-421C-BBBE-87B55C71E878}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{286B33D9-ACB6-421C-BBBE-87B55C71E878}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{286B33D9-ACB6-421C-BBBE-87B55C71E878}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{286B33D9-ACB6-421C-BBBE-87B55C71E878}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
